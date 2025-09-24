@@ -1,0 +1,107 @@
+TERMS AND CONDITIONS OF SERVICE
+
+EFFECTIVE DATE: SEPTEMBER 24, 2023
+
+1. INTRODUCTION
+
+These Terms and Conditions ("Terms") govern your access to and use of our services, including our website, applications, and other products and services (collectively, the "Services"). By accessing or using our Services, you agree to be bound by these Terms and our Privacy Policy.
+
+2. DEFINITIONS
+
+2.1 "Company," "we," "us," and "our" refer to Legal Document Simplifier Corp., a corporation registered under the laws of Delaware, with its principal place of business at 123 Legal Street, San Francisco, CA 94105.
+
+2.2 "User," "you," and "your" refer to the individual or entity accessing or using the Services.
+
+2.3 "Content" refers to any information, text, graphics, photos, or other materials uploaded, downloaded, or appearing on the Services.
+
+3. ELIGIBILITY
+
+3.1 You must be at least 18 years of age to access or use our Services. By accessing or using our Services, you represent and warrant that you are at least 18 years old.
+
+3.2 If you are accessing or using our Services on behalf of a company, organization, or other entity, you represent and warrant that you have the authority to bind such entity to these Terms, in which case the terms "User," "you," or "your" shall refer to such entity.
+
+4. ACCOUNT REGISTRATION
+
+4.1 To access certain features of the Services, you may be required to register for an account. You agree to provide accurate, current, and complete information during the registration process and to update such information to keep it accurate, current, and complete.
+
+4.2 You are responsible for safeguarding your account credentials and for all activities that occur under your account. You agree to notify us immediately of any unauthorized use of your account or any other breach of security.
+
+5. INTELLECTUAL PROPERTY RIGHTS
+
+5.1 The Services and its original content, features, and functionality are and will remain the exclusive property of the Company and its licensors. The Services are protected by copyright, trademark, and other laws of both the United States and foreign countries.
+
+5.2 Subject to your compliance with these Terms, the Company grants you a limited, non-exclusive, non-transferable, non-sublicensable license to access and use the Services for your personal or internal business purposes.
+
+6. USER CONTENT
+
+6.1 You retain all rights in, and are solely responsible for, the Content you post to the Services.
+
+6.2 By posting Content to the Services, you grant us a worldwide, non-exclusive, royalty-free license (with the right to sublicense) to use, copy, reproduce, process, adapt, modify, publish, transmit, display, and distribute such Content in any and all media or distribution methods now known or later developed.
+
+7. PROHIBITED CONDUCT
+
+7.1 You agree not to engage in any of the following prohibited activities:
+
+7.1.1 Copying, distributing, or disclosing any part of the Services in any medium, including without limitation by any automated or non-automated "scraping";
+
+7.1.2 Using any automated system, including without limitation "robots," "spiders," "offline readers," etc., to access the Services;
+
+7.1.3 Transmitting spam, chain letters, or other unsolicited email;
+
+7.1.4 Attempting to interfere with, compromise the system integrity or security, or decipher any transmissions to or from the servers running the Services;
+
+7.1.5 Uploading invalid data, viruses, worms, or other software agents through the Services;
+
+7.1.6 Collecting or harvesting any personally identifiable information from the Services;
+
+7.1.7 Using the Services for any commercial solicitation purposes without our prior written consent;
+
+7.1.8 Impersonating another person or otherwise misrepresenting your affiliation with a person or entity;
+
+7.1.9 Violating any applicable law or regulation; or
+
+7.1.10 Encouraging or enabling any other individual to do any of the foregoing.
+
+8. TERMINATION
+
+8.1 We may terminate or suspend your access to all or part of the Services, without prior notice or liability, for any reason, including without limitation if you breach these Terms.
+
+8.2 Upon termination, your right to use the Services will immediately cease.
+
+9. DISCLAIMER OF WARRANTIES
+
+9.1 THE SERVICES ARE PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS, WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.
+
+9.2 THE COMPANY DOES NOT WARRANT THAT THE SERVICES WILL BE UNINTERRUPTED OR ERROR-FREE, THAT DEFECTS WILL BE CORRECTED, OR THAT THE SERVICES OR THE SERVERS THAT MAKE THEM AVAILABLE ARE FREE OF VIRUSES OR OTHER HARMFUL COMPONENTS.
+
+10. LIMITATION OF LIABILITY
+
+10.1 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COMPANY, ITS AFFILIATES, DIRECTORS, EMPLOYEES, AGENTS, OR LICENSORS BE LIABLE FOR ANY INDIRECT, PUNITIVE, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES, INCLUDING WITHOUT LIMITATION DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA, OR OTHER INTANGIBLE LOSSES, THAT RESULT FROM THE USE OF, OR INABILITY TO USE, THE SERVICES.
+
+10.2 IN NO EVENT SHALL THE COMPANY'S AGGREGATE LIABILITY FOR ALL CLAIMS RELATED TO THE SERVICES EXCEED THE GREATER OF ONE HUNDRED DOLLARS ($100) OR THE AMOUNTS PAID BY YOU TO THE COMPANY FOR THE PAST SIX MONTHS OF THE SERVICES IN QUESTION.
+
+11. INDEMNIFICATION
+
+11.1 You agree to defend, indemnify, and hold harmless the Company, its affiliates, licensors, and service providers, and its and their respective officers, directors, employees, contractors, agents, licensors, suppliers, successors, and assigns from and against any claims, liabilities, damages, judgments, awards, losses, costs, expenses, or fees (including reasonable attorneys' fees) arising out of or relating to your violation of these Terms or your use of the Services.
+
+12. GOVERNING LAW AND JURISDICTION
+
+12.1 These Terms and any dispute arising out of or related to these Terms or the Services shall be governed by and construed in accordance with the laws of the State of California, without giving effect to any choice or conflict of law provision or rule.
+
+12.2 Any legal suit, action, or proceeding arising out of, or related to, these Terms or the Services shall be instituted exclusively in the federal courts of the United States or the courts of the State of California, in each case located in the City and County of San Francisco, although we retain the right to bring any suit, action, or proceeding against you for breach of these Terms in your country of residence or any other relevant country.
+
+13. CHANGES TO TERMS
+
+13.1 We reserve the right, at our sole discretion, to modify or replace these Terms at any time. If a revision is material, we will provide at least 30 days' notice prior to any new terms taking effect. What constitutes a material change will be determined at our sole discretion.
+
+13.2 By continuing to access or use our Services after any revisions become effective, you agree to be bound by the revised terms. If you do not agree to the new terms, you are no longer authorized to use the Services.
+
+14. ENTIRE AGREEMENT
+
+14.1 These Terms constitute the entire agreement between you and the Company regarding the Services and supersede all prior and contemporaneous written or oral agreements between you and the Company.
+
+14.2 If any provision of these Terms is held to be invalid or unenforceable by a court of competent jurisdiction, the remaining provisions of these Terms will remain in effect.
+
+15. CONTACT INFORMATION
+
+15.1 If you have any questions about these Terms, please contact us at legal@legaldocumentsimplifier.com.
